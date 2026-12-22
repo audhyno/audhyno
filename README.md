@@ -34,8 +34,8 @@ Klik satu sisi, lalu kirim issue yang sudah terisi. Kiri dan kanan bergantian ma
 
 <!-- balap:mulai -->
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/balap-malam.svg?n=0">
-  <img src="assets/balap-siang.svg?n=0" width="100%" alt="Sampan di petak 0 dari 40 menuju garis khatulistiwa">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/balap-malam.svg?n=2">
+  <img src="assets/balap-siang.svg?n=2" width="100%" alt="Sampan di petak 3 dari 40 menuju garis khatulistiwa">
 </picture>
 
 <p align="center">
@@ -44,9 +44,10 @@ Klik satu sisi, lalu kirim issue yang sudah terisi. Kiri dan kanan bergantian ma
   <a href="https://github.com/audhyno/audhyno/issues/new?title=kayuh%7Ckanan&body=Tinggal%20kirim%20issue%20ini.%20Sampannya%20bergerak%20sekitar%20satu%20menit%20lagi."><img src="assets/tombol-kanan.svg" width="150" alt="Kayuh kanan"></a>
 </p>
 
-**Putaran 1, petak 0 dari 40.** Sampan masih di garis mulai.
+**Putaran 1, petak 3 dari 40.** Kayuhan terakhir kanan, jadi **kiri** sekarang maju 2 petak.
 
-Belum ada yang mengayuh. Jadi yang pertama!
+Baru saja mengayuh: [audhyno](https://github.com/audhyno)<br>
+Paling rajin: [audhyno](https://github.com/audhyno) (2)
 <!-- balap:selesai -->
 
 ## Karya pilihan
