@@ -1,167 +1,127 @@
-<div align="center">
+<a href="https://audhyno.vercel.app">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-malam.svg">
+    <img src="assets/banner-siang.svg" width="100%" alt="Kota piksel di tepi Sungai Kapuas. Audhyno melambaikan tangan di sebelah namanya, sampan lewat di belakang, dan Tugu Khatulistiwa berdiri di ujung kanan. Tulisannya: alat web yang langsung kepakai.">
+  </picture>
+</a>
 
-  <!-- Header Typing Banner -->
-  <a href="https://github.com/audhyno">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=1500&pause=700&color=58A6FF&center=true&vCenter=true&multiline=false&width=620&height=50&lines=Hi%2C+I'm+Audhyno+%F0%9F%91%8B;Creative+Developer+%26+Software+Engineer;Crafting+Interactive+Web+Experiences;Architecting+Roblox+Game+Systems+(Luau)" alt="Typing SVG" />
-  </a>
+<br>
 
-  <p align="center">
-    <strong>Focused on modern web engineering, C++ hardware logic, AI-assisted workflows, and digital media production.</strong>
-  </p>
-
-  <!-- Quick Social Badges -->
-  <p align="center">
-    <a href="https://github.com/audhyno">
-      <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
-    <a href="https://linkedin.com/in/audhyno">
-      <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="https://x.com/audhyno">
-      <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X / Twitter" />
-    </a>
-    <a href="mailto:audhyno@example.com">
-      <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
-
-</div>
-
----
-
-### 👨‍💻 About Me
-
-```yaml
-name: Dude Audhyno Danarto
-alias: Audhyno
-role: Creative Technologist & Student Developer
-organization: Club President @ Ganesha-IT (SMAN 1 Pontianak)
-interests: [Web Engineering, AI & LLM Workflows, Hardware/IoT Logic, FinTech & Market Analysis]
-currently_learning: [Full-Stack Web Architecture, Computer Science & Information Systems, Quantitative Analysis]
-philosophy: Systems Thinking • Clean UI/UX • Continuous Optimization
-```
-
-- 🌐 **Web Engineering:** Crafting responsive, modern web interfaces and interactive digital experiences using HTML5, CSS3, JavaScript, and modern UI frameworks.
-- ⚡ **Hardware & Systems Logic:** Programming microcontroller logic with C++ and Arduino, applying physics and systems-thinking to build functional hardware prototypes (*AquaVac*).
-- 📈 **Data & Market Analysis:** Exploring financial markets and time-series data patterns using technical indicators (*EMA 20, Supertrend*) and structured business modeling.
-- 🎬 **Creative Media & Leadership:** Leading web development workshops as President of **Ganesha IT Club** & directing end-to-end digital film productions (*ONE-4K*).
-- 💡 **Passion:** Bridging code, data patterns, and visual storytelling through AI-accelerated workflows to build impactful technology.
----
-
-### 🛠️ Tech Stack & Tooling
-
-<div align="center">
-
-#### **Languages & Core**
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,lua,html,css&theme=dark" alt="Languages" />
+  <a href="https://audhyno.vercel.app"><img src="https://img.shields.io/badge/Buka_portofolio-F0953F?style=for-the-badge&logo=vercel&logoColor=white" alt="Buka portofolio"></a>
+  <a href="https://www.instagram.com/dudeaudhyno/"><img src="https://img.shields.io/badge/@dudeaudhyno-B4532C?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram @dudeaudhyno"></a>
+  <a href="https://kayuh-kapuas.vercel.app"><img src="https://img.shields.io/badge/Main_Kayuh_Kapuas-432C66?style=for-the-badge&logo=threedotjs&logoColor=white" alt="Main Kayuh Kapuas"></a>
 </p>
 
-#### **Frontend, 3D & Creative Web**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,threejs,vite&theme=dark" alt="Frontend & 3D" />
-</p>
+## Halo, saya Audhyno
 
-#### **Backend, State & Runtime**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,npm,bun&theme=dark" alt="Backend & Runtime" />
-</p>
+Dude Audhyno Danarto, pelajar **SMAN 1 Pontianak** dan ketua **Ganesha IT**, klub IT di sekolah.
 
-#### **Workflow, Dev Tools & Design**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,postman&theme=dark" alt="Dev Tools" />
-</p>
+Saya bikin alat kecil berbahasa Indonesia untuk urusan yang sering merepotkan: foto yang kebesaran, PDF yang harus digabung, cicilan yang susah dihitung. Sebisa mungkin semuanya diproses di perangkat pemakainya, supaya datanya tidak ke mana-mana.
 
-</div>
+Tiap gedung di kota atas mewakili satu karya. Semuanya bisa dibuka dan dicoba sekarang juga.
 
----
+> **In English:** I'm a high school student from Pontianak, a city right on the equator. I build small web tools in Indonesian that mostly run in your browser, no account needed.
 
-### 🚀 Featured Architectural Projects
+## Terbaru: Kayuh Kapuas
+
+<a href="https://kayuh-kapuas.vercel.app"><img src="assets/kayuh-kapuas.jpg" width="100%" alt="Sampan melaju di Sungai Kapuas, di depan Keraton Kadriyah"></a>
+
+Game balap sampan 3D dari hulu Jembatan Kapuas I sampai garis khatulistiwa. Main langsung di browser HP atau laptop. Selesai balapan, kirim tautannya dan temanmu melawan sampan bayanganmu.
+
+**[Main sekarang](https://kayuh-kapuas.vercel.app)** · [Kode](https://github.com/audhyno/kayuh-kapuas) · TypeScript, three.js
+
+## Karya pilihan
 
 <table>
   <tr>
-    <td width="50%">
-      <h3 align="center">🌐 3D Interactive Portfolio CMS</h3>
-      <p align="center">
-        <a href="https://github.com/audhyno/portfolio-3d-cms">
-          <img src="https://img.shields.io/badge/Next.js_16-React_19-Three.js-58A6FF?style=flat-square&logo=next.js&logoColor=white" alt="Stack" />
-        </a>
-      </p>
-      <ul>
-        <li>Modern 3D web experience powered by <code>@react-three/fiber</code> and <code>drei</code>.</li>
-        <li>Smooth scrolling mechanics with Lenis and micro-animations via Framer Motion.</li>
-        <li>Clean dynamic CMS architecture with Tailwind CSS v4 styling.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <a href="https://alat-pdf-ten.vercel.app"><img src="assets/alat-pdf.webp" width="100%" alt="Tampilan Alat PDF"></a>
+      <h3>Alat PDF</h3>
+      <p>Konversi, gabung, pisah, kompres, dan tanda tangan PDF di satu halaman, tanpa upload.</p>
+      <p><a href="https://alat-pdf-ten.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/alat-pdf">Kode</a> · JavaScript, pdf-lib</p>
     </td>
-    <td width="50%">
-      <h3 align="center">🎮 Sci-Fi Procedural Obby Engine</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Luau-Modular_Architecture-Procedural-58A6FF?style=flat-square&logo=roblox&logoColor=white" alt="Stack" />
-      </p>
-      <ul>
-        <li>50-stage procedural level generator with sector-based difficulty scaling.</li>
-        <li>Strict client-server security model with memory-safe DataStore handlers.</li>
-        <li>Cyberpunk minimalist visual HUD, responsive tweening, and custom particle FX.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <a href="https://hapus-background-sandy.vercel.app"><img src="assets/hapus-background.webp" width="100%" alt="Tampilan Hapus Background"></a>
+      <h3>Hapus Background</h3>
+      <p>Hapus latar foto dengan AI di perangkatmu sendiri. Modelnya dikompres dari 170 MB jadi 44 MB.</p>
+      <p><a href="https://hapus-background-sandy.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/hapus-background">Kode</a> · ONNX Runtime, WebAssembly</p>
     </td>
   </tr>
   <tr>
-    <td width="50%">
-      <h3 align="center">🎬 Programmatic Video Automation</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Remotion-TypeScript-Automation-58A6FF?style=flat-square&logo=react&logoColor=white" alt="Stack" />
-      </p>
-      <ul>
-        <li>Code-driven motion graphics and video synthesis using React components.</li>
-        <li>Automated promo assets and video rendering pipelines with pixel precision.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <a href="https://jadwal-sholat-two-rust.vercel.app"><img src="assets/jadwal-sholat.webp" width="100%" alt="Tampilan Jadwal Sholat"></a>
+      <h3>Jadwal Sholat</h3>
+      <p>Waktu sholat dan arah kiblat untuk 514 kabupaten/kota, dihitung dari posisi matahari tanpa API.</p>
+      <p><a href="https://jadwal-sholat-two-rust.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/jadwal-sholat">Kode</a> · JavaScript, PWA</p>
     </td>
-    <td width="50%">
-      <h3 align="center">⚡ High-Performance Systems & Tools</h3>
-      <p align="center">
-        <img src="https://img.shields.io/badge/TypeScript-Architecture-Tools-58A6FF?style=flat-square&logo=typescript&logoColor=white" alt="Stack" />
-      </p>
-      <ul>
-        <li>Modular utilities, CLI tools, and reproducible dev environments.</li>
-        <li>Focus on strict type safety, zero bloat, and maintainable abstractions.</li>
-      </ul>
+    <td width="50%" valign="top">
+      <a href="https://langit-xi.vercel.app"><img src="assets/langit.webp" width="100%" alt="Tampilan Langit"></a>
+      <h3>Langit</h3>
+      <p>Cuaca dan kualitas udara kota mana pun. Tanpa framework, semua grafiknya SVG buatan sendiri.</p>
+      <p><a href="https://langit-xi.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/langit">Kode</a> · JavaScript, Open-Meteo</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://jadwal-farm-genshin.vercel.app"><img src="assets/jadwal-farm-genshin.webp" width="100%" alt="Tampilan Jadwal Farm"></a>
+      <h3>Jadwal Farm</h3>
+      <p>Perencana farming Genshin Impact, dari domain hari ini sampai habisnya resin.</p>
+      <p><a href="https://jadwal-farm-genshin.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/jadwal-farm-genshin">Kode</a> · JavaScript, Python</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://e-voting-smansa.vercel.app"><img src="assets/e-voting.webp" width="100%" alt="Tampilan E-Voting OSIS"></a>
+      <h3>E-Voting OSIS</h3>
+      <p>Bilik suara digital pemilihan OSIS SMAN 1 Pontianak 2026/2027. Kredit kode: ZianBOT by zianxy.</p>
+      <p><a href="https://e-voting-smansa.vercel.app"><b>Lihat</b></a> · <a href="https://github.com/audhyno/evoting2026">Kode</a> · JavaScript, Apps Script</p>
     </td>
   </tr>
 </table>
 
----
+<details>
+<summary><b>Buka 17 karya lainnya</b></summary>
+<br>
 
-### 📊 GitHub Activity & Metrics
+| Untuk | Karya | Gunanya |
+| --- | --- | --- |
+| Foto & dokumen | [Pas Foto](https://pas-foto-dun.vercel.app) | Pas foto merah atau biru dari selfie, siap cetak |
+| | [Kecilin Foto](https://kecilin-foto.vercel.app) | Kompres foto sampai pas di bawah batas ukuran formulir online |
+| | [SuratGo](https://suratgo-delta.vercel.app) | Isi formulir, surat resmi langsung jadi |
+| Sehari-hari | [Takar](https://takar-sigma.vercel.app) | Konverter satuan yang kenal ons, kuintal, dan tumbak |
+| | [Sedot](https://sedot-six.vercel.app) | Tempel link, simpan video atau audionya |
+| | [JemputAin](https://jemputain.vercel.app) | Bandingkan estimasi harga tiket pesawat dan kereta |
+| | [Pembuat QR Code](https://qr-code-two-gold.vercel.app) | QR untuk link, Wi-Fi, dan WhatsApp |
+| Belajar | [LinguaLive](https://lingualive-weld.vercel.app) | Latihan ngobrol bahasa asing dengan AI yang menjawab lewat suara |
+| | [Kalku](https://kalku-kappa.vercel.app) | Kalkulator matematika yang menunjukkan caranya |
+| | [Kartu Hafalan](https://kartu-hafalan-mu.vercel.app) | Flashcard dengan sistem kotak Leitner |
+| | [Fokus Pomodoro](https://fokus-pomodoro-amber.vercel.app) | Timer pomodoro dengan daftar tugas |
+| Uang | [Buat Invoice](https://buat-invoice-theta.vercel.app) | Invoice, penawaran, dan kwitansi rapi tanpa daftar akun |
+| | [Hitung Cicilan](https://hitung-cicilan-five.vercel.app) | Berapa cicilannya, dan berapa bunga yang sebenarnya dibayar |
+| | [Patungan](https://bagibagi-delta.vercel.app) | Catat pengeluaran bareng, lihat siapa transfer ke siapa |
+| Sekolah | [Kamus Mini Web Dev](https://audhyno.github.io/Kamus-HTML-dan-CSS/) | Kamus HTML dan CSS untuk anggota baru Ganesha IT |
+| Developer & AI | [Jarvis from Kapuas](https://jarvisfromkapuas.vercel.app) | Asisten suara untuk saham Indonesia, kripto, dan agenda harian |
+| | [DevBox](https://devbox-sandy.vercel.app) | Dua belas alat developer dalam satu halaman |
 
-<div align="center">
+</details>
 
-  <table border="0">
-    <tr>
-      <td>
-        <img src="https://github-readme-stats.vercel.app/api?username=audhyno&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" alt="Audhyno's GitHub Stats" width="410" />
-      </td>
-      <td>
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=audhyno&theme=tokyonight&hide_border=true&background=0d1117&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&stroke=58a6ff" alt="Audhyno's GitHub Streak" width="410" />
-      </td>
-    </tr>
-  </table>
+## Alat yang saya pakai
 
-  <br />
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=9&theme=dark">
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=9&theme=light" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, three.js, Vite, Node.js, Express, Python, Firebase, Lua, C++, Arduino, Figma, Git">
+  </picture>
+</p>
 
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=audhyno&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top Languages" />
+## Di luar web
 
-</div>
+- **Perangkat keras:** AquaVac, purwarupa yang dirakit dengan Arduino dan diprogram dengan C++.
+- **Roblox:** mesin obby dengan Luau yang menyusun 50 tahap secara otomatis.
+- **Film:** produser ONE-4K, produksi film digital dari awal sampai akhir.
+- **Pasar keuangan:** belajar membaca grafik dan analisis kuantitatif.
 
----
+## Mau bikin sesuatu bareng?
 
-### 🐍 Contribution Activity
+Punya ide alat yang belum ada? Ajak saya lewat [Instagram](https://www.instagram.com/dudeaudhyno/), atau jalan-jalan dulu di [kota versi 3D-nya](https://audhyno.vercel.app).
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/audhyno/audhyno/output/github-contribution-grid-snake-dark.svg" alt="Snake Contribution Graph" width="100%" />
-</div>
-
----
-
-<div align="center">
-  <sub>Designed with clean minimalist principles • Crafted for <a href="https://github.com/audhyno">@audhyno</a></sub>
-</div>
+<p align="center"><sub>Dibuat di Pontianak, 0° lintang.</sub></p>
