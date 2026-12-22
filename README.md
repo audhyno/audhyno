@@ -1,7 +1,7 @@
 <a href="https://audhyno.vercel.app">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-malam.svg">
-    <img src="assets/banner-siang.svg" width="100%" alt="Kota piksel di tepi Sungai Kapuas. Audhyno melambaikan tangan di sebelah namanya, sampan lewat di belakang, dan Tugu Khatulistiwa berdiri di ujung kanan. Tulisannya: alat web yang langsung kepakai.">
+    <img src="assets/banner-siang.svg" width="100%" alt="Kota piksel di tepi Sungai Kapuas. Audhyno melambaikan tangan di sebelah namanya, sampan lewat di belakang, dan Tugu Khatulistiwa berdiri di ujung kanan.">
   </picture>
 </a>
 

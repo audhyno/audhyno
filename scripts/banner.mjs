@@ -4,7 +4,7 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 const W = 300;
-const H = 136;
+const H = 130;
 const orang = JSON.parse(readFileSync(new URL('./orang.json', import.meta.url), 'utf8'));
 
 // Satu gedung untuk satu karya. Tambah angka di sini kalau ada karya baru.
@@ -16,14 +16,14 @@ const TEMA = {
     gedung: ['#3b2a6b', '#5a2438', '#1f3f73', '#5b4322', '#1d5560', '#2c2f86'],
     jendela: ['#ffd98a', '#ffc45c'], redup: '#ffffff14', nyala: 0.62,
     air: '#1b2450', riak: '#4a5a9c', tepi: '#28305f', tanah: '#2d3768', tanah2: '#27305c', pohon: ['#1f4a44', '#2a5c4e'],
-    garis: '#c9c6dd', muka: '#ffe3a4', sisi: ['#f0953f', '#d9762f', '#b4532c'], bayang: '#1c2247', teks: '#ffe3a4', batu: '#8b8fb0', emas: '#f0953f',
+    garis: '#c9c6dd', muka: '#ffe3a4', sisi: ['#f0953f', '#d9762f', '#b4532c'], bayang: '#1c2247', batu: '#8b8fb0', emas: '#f0953f',
   },
   siang: {
     langit: ['#7fc4e8', '#93cfeb', '#a9daed', '#c2e5ee', '#dceeea'],
     gedung: ['#8f7fd0', '#d9776a', '#5f9bd6', '#dcae5c', '#4fa8a4', '#7484d8'],
     jendela: ['#fff6da', '#f4fbff'], redup: '#1b1f4a30', nyala: 0.5,
     air: '#5fa9c4', riak: '#b5e0e6', tepi: '#d8c79a', tanah: '#f2e8cd', tanah2: '#e9dcba', pohon: ['#3f8a5a', '#56a368'],
-    garis: '#b23a16', muka: '#ffb84d', sisi: ['#e0752c', '#c65a22', '#9c3f1a'], bayang: '#cfc3b4', teks: '#8f2e12', batu: '#8a8494', emas: '#b23a16',
+    garis: '#b23a16', muka: '#ffb84d', sisi: ['#e0752c', '#c65a22', '#9c3f1a'], bayang: '#cfc3b4', batu: '#8a8494', emas: '#b23a16',
   },
 };
 
@@ -35,13 +35,6 @@ const HURUF = {
   Y: '###...### ###...### ###...### ###...### ######### .#######. ...###... ...###... ...###... ...###...',
   N: '###...### ####..### #####.### ######### ######### ###.##### ###..#### ###...### ###...### ###...###',
   O: '.#######. ######### ###...### ###...### ###...### ###...### ###...### ###...### ######### .#######.',
-};
-
-// Huruf kecil 5 x 5: tiap angka satu baris, lima bit.
-const KECIL = {
-  A: [14, 17, 31, 17, 17], B: [30, 17, 30, 17, 30], E: [31, 16, 30, 16, 31], G: [15, 16, 19, 17, 15], I: [31, 4, 4, 4, 31],
-  K: [17, 18, 28, 18, 17], L: [16, 16, 16, 16, 31], N: [17, 25, 21, 19, 17], P: [30, 17, 30, 16, 16], S: [15, 16, 14, 1, 30],
-  T: [31, 4, 4, 4, 4], U: [17, 17, 17, 17, 14], W: [17, 17, 21, 27, 17], Y: [17, 10, 4, 4, 4],
 };
 
 // Acak yang selalu sama, supaya gambar tidak berubah tiap kali dibuat.
@@ -158,19 +151,8 @@ function banner(nama) {
   darat.kotak(tx + 16, 89, 1, 3, t.emas);
   darat.kotak(tx + 18, 90, 1, 1, t.emas);
 
-  // Kalimat di bawah nama.
-  const kalimat = 'ALAT WEB YANG LANGSUNG KEPAKAI';
-  const lebar = [...kalimat].reduce((n, h) => n + (h === ' ' ? 4 : 6), -1);
-  let x = Math.round((W - lebar) / 2);
-  for (const h of kalimat) {
-    KECIL[h]?.forEach((b, j) => {
-      for (let i = 0; i < 5; i++) if (b & (16 >> i)) darat.kotak(x + i, 125 + j, 1, 1, t.teks);
-    });
-    x += h === ' ' ? 4 : 6;
-  }
-
   const kunang = [new Lapis(), new Lapis(), new Lapis()];
-  if (malam) for (let i = 0; i < 21; i++) kunang[i % 3].kotak(Math.floor(acak() * W), 74 + Math.floor(acak() * 58), 1, 1, '#fff2a0');
+  if (malam) for (let i = 0; i < 21; i++) kunang[i % 3].kotak(Math.floor(acak() * W), 74 + Math.floor(acak() * 52), 1, 1, '#fff2a0');
 
   const bingkai = Object.entries(orang.bingkai).map(([n, b]) => {
     const l = new Lapis();
@@ -199,7 +181,7 @@ function banner(nama) {
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.diam{visibility:hidden}.sampan{transform:translateX(120px)}}`.replace(/\n/g, '');
 
   const g = (kelas, l) => (`${l}` ? `<g class="${kelas}">${l}</g>` : '');
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W * 4}" height="${H * 4}" shape-rendering="crispEdges" role="img" aria-label="Audhyno: alat web yang langsung kepakai">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W * 4}" height="${H * 4}" shape-rendering="crispEdges" role="img" aria-label="Audhyno">
 <style>${gaya}</style><clipPath id="b"><rect width="${W}" height="${H}" rx="5"/></clipPath><g clip-path="url(#b)">
 ${latar}${kelip.map((l, i) => g(`k${i}`, l)).join('')}${`${awan}` && `<g class="awan">${awan}<g transform="translate(-${W})">${awan}</g></g>`}
 ${kota}${lampu.map((l, i) => g(`l${i}`, l)).join('')}
