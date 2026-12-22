@@ -1,8 +1,5 @@
 <a href="https://audhyno.vercel.app">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-malam.svg">
-    <img src="assets/banner-siang.svg" width="100%" alt="Kota piksel di tepi Sungai Kapuas. Audhyno melambaikan tangan di sebelah namanya, sampan lewat di belakang, dan Tugu Khatulistiwa berdiri di ujung kanan.">
-  </picture>
+  <img src="assets/banner.svg" width="100%" alt="Kota piksel di tepi Sungai Kapuas. Audhyno melambaikan tangan di sebelah namanya, sampan lewat di belakang, dan Tugu Khatulistiwa berdiri di ujung kanan.">
 </a>
 
 <br>
@@ -19,7 +16,7 @@ Dude Audhyno Danarto, pelajar **SMAN 1 Pontianak** dan ketua **Ganesha IT**, klu
 
 Saya bikin alat kecil berbahasa Indonesia untuk urusan yang sering merepotkan: foto yang kebesaran, PDF yang harus digabung, cicilan yang susah dihitung. Sebisa mungkin semuanya diproses di perangkat pemakainya, supaya datanya tidak ke mana-mana.
 
-Tiap gedung di kota atas mewakili satu karya. Semuanya bisa dibuka dan dicoba sekarang juga.
+Tiap gedung di kota atas mewakili satu karya, dan semuanya bisa dibuka sekarang juga. Langitnya mengikuti jam dan cuaca Pontianak: kalau di sini hujan, di sana juga hujan.
 
 > **In English:** I'm a high school student from Pontianak, a city right on the equator. I build small web tools in Indonesian that mostly run in your browser, no account needed.
 
@@ -30,6 +27,27 @@ Tiap gedung di kota atas mewakili satu karya. Semuanya bisa dibuka dan dicoba se
 Game balap sampan 3D dari hulu Jembatan Kapuas I sampai garis khatulistiwa. Main langsung di browser HP atau laptop. Selesai balapan, kirim tautannya dan temanmu melawan sampan bayanganmu.
 
 **[Main sekarang](https://kayuh-kapuas.vercel.app)** · [Kode](https://github.com/audhyno/kayuh-kapuas) · TypeScript, three.js
+
+## Kayuh sampan ini bareng
+
+Klik satu sisi, lalu kirim issue yang sudah terisi. Kiri dan kanan bergantian maju 2 petak, sisi yang sama cuma 1. Siapa pun boleh ikut, asal punya akun GitHub.
+
+<!-- balap:mulai -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/balap-malam.svg?n=0">
+  <img src="assets/balap-siang.svg?n=0" width="100%" alt="Sampan di petak 0 dari 40 menuju garis khatulistiwa">
+</picture>
+
+<p align="center">
+  <a href="https://github.com/audhyno/audhyno/issues/new?title=kayuh%7Ckiri&body=Tinggal%20kirim%20issue%20ini.%20Sampannya%20bergerak%20sekitar%20satu%20menit%20lagi."><img src="assets/tombol-kiri.svg" width="150" alt="Kayuh kiri"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/audhyno/audhyno/issues/new?title=kayuh%7Ckanan&body=Tinggal%20kirim%20issue%20ini.%20Sampannya%20bergerak%20sekitar%20satu%20menit%20lagi."><img src="assets/tombol-kanan.svg" width="150" alt="Kayuh kanan"></a>
+</p>
+
+**Putaran 1, petak 0 dari 40.** Sampan masih di garis mulai.
+
+Belum ada yang mengayuh. Jadi yang pertama!
+<!-- balap:selesai -->
 
 ## Karya pilihan
 
@@ -112,6 +130,18 @@ Game balap sampan 3D dari hulu Jembatan Kapuas I sampai garis khatulistiwa. Main
     <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=9&theme=light" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, three.js, Vite, Node.js, Express, Python, Firebase, Lua, C++, Arduino, Figma, Git">
   </picture>
 </p>
+
+## Perjalanan 2026
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/perjalanan-malam.svg">
+  <img src="assets/perjalanan-siang.svg" width="100%" alt="Sampan menyusuri sungai berkelok dan singgah di empat tempat: April, Juli, Oktober, dan Desember">
+</picture>
+
+- **April:** [Kamus Mini Web Dev](https://audhyno.github.io/Kamus-HTML-dan-CSS/) untuk anggota baru Ganesha IT.
+- **Juli:** [halaman sambutan MPLS](https://github.com/audhyno/Welcome-To-Ganesha-IT-2026-by-audhyno) untuk siswa baru yang ingin mengenal klub IT.
+- **Oktober sampai November:** [e-voting OSIS](https://e-voting-smansa.vercel.app) SMAN 1 Pontianak.
+- **Desember:** [Kayuh Kapuas](https://kayuh-kapuas.vercel.app), balap sampan 3D sampai garis khatulistiwa.
 
 ## Di luar web
 

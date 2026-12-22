@@ -1,0 +1,28 @@
+name: Kayuh sampan
+
+on:
+  issues:
+    types: [opened]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+# Satu per satu. Tiap kali jalan, semua issue kayuhan yang masih terbuka ikut dihitung.
+concurrency:
+  group: balap
+
+jobs:
+  balap:
+    if: github.event_name == 'workflow_dispatch' || startsWith(github.event.issue.title, 'kayuh|')
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - run: node scripts/balap.mjs
+      - run: bash scripts/simpan.sh 'Sampan dikayuh' README.md data/balap.json assets/balap-malam.svg assets/balap-siang.svg
+      - run: node scripts/balap.mjs balas

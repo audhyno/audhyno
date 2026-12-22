@@ -25,3 +25,13 @@ export class Lapis {
     return this.isi.map(({ c, d }) => `<path fill="${c}" d="${d}"/>`).join('');
   }
 }
+
+export const WARNA_SAMPAN = { h: '#e9d9a0', s: '#b57a4e', b: '#f2b632', k: '#4a3325', c: '#a8512c', e: '#6e3220', d: '#d8b27a', l: '#ffe9a8' };
+
+/** Tugu Khatulistiwa kecil, 17 x 24. */
+export function tugu(l, x, y, emas) {
+  for (const i of [4, 7, 9, 12]) l.kotak(x + i, y + 7, 1, 13, '#7a6a72');
+  l.kotak(x + 2, y + 19, 13, 2, '#8b8fb0');
+  l.kotak(x, y + 21, 17, 3, '#8b8fb0');
+  l.gambar(['...#####...', '.##.....##.', '#.........#', '##############', '#.........#', '.##.....##.', '...#####...'], x + 3, y, { '#': emas });
+}

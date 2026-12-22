@@ -1,0 +1,20 @@
+name: Langit Pontianak
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: langit
+
+jobs:
+  langit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node scripts/banner.mjs
+      - run: bash scripts/simpan.sh 'Perbarui langit Pontianak' assets/banner.svg
