@@ -115,10 +115,41 @@ Game balap sampan 3D dari hulu Jembatan Kapuas I sampai garis khatulistiwa. Main
 
 ## Di luar web
 
-- **Perangkat keras:** AquaVac, purwarupa yang dirakit dengan Arduino dan diprogram dengan C++.
-- **Roblox:** mesin obby dengan Luau yang menyusun 50 tahap secara otomatis.
-- **Film:** produser ONE-4K, produksi film digital dari awal sampai akhir.
-- **Pasar keuangan:** belajar membaca grafik dan analisis kuantitatif.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/adegan-arduino.svg" width="100%" alt="Papan Arduino dengan tiga lampu yang menyala bergantian">
+      <h3>Perangkat keras</h3>
+      <p>AquaVac, purwarupa yang dirakit dengan Arduino dan diprogram dengan C++.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/adegan-roblox.svg" width="100%" alt="Audhyno melompati balok warna-warni di lintasan obby">
+      <h3>Roblox</h3>
+      <p>Mesin obby dengan Luau yang menyusun 50 tahap secara otomatis.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/adegan-film.svg" width="100%" alt="Audhyno melambai di jendela bidik kamera di sebelah papan klap">
+      <h3>Film</h3>
+      <p>Produser ONE-4K, produksi film digital dari awal sampai akhir.</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/adegan-pasar.svg" width="100%" alt="Grafik lilin yang bergerak dengan garis rata-rata">
+      <h3>Pasar keuangan</h3>
+      <p>Belajar membaca grafik dan analisis kuantitatif.</p>
+    </td>
+  </tr>
+</table>
+
+## Panen di Kapuas
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/panen-malam.svg">
+  <img src="assets/panen-siang.svg" width="100%" alt="Sampan menyusuri sungai dan memanen eceng gondok. Tiap rumpun adalah satu hari dengan kontribusi GitHub.">
+</picture>
+
+Tiap rumpun eceng gondok adalah satu hari dengan kontribusi GitHub dalam setahun terakhir. Makin rimbun, makin banyak kontribusinya. Sungainya diperbarui tiap malam.
 
 ## Mau bikin sesuatu bareng?
 

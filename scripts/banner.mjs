@@ -1,12 +1,11 @@
 // Menggambar banner profil: node scripts/banner.mjs
 // Hasilnya assets/banner-malam.svg (mode gelap) dan assets/banner-siang.svg (mode terang).
 
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
+import { Lapis, SAMPAN, orang } from './piksel.mjs';
 
 const W = 300;
 const H = 130;
-const orang = JSON.parse(readFileSync(new URL('./orang.json', import.meta.url), 'utf8'));
-
 // Satu gedung untuk satu karya. Tambah angka di sini kalau ada karya baru.
 const GEDUNG = [15, 22, 18, 27, 13, 20, 31, 17, 24, 14, 21, 28, 16, 25, 19, 34, 15, 23, 18, 29, 14, 26, 20, 16];
 
@@ -41,26 +40,6 @@ const HURUF = {
 let benih = 7;
 const acak = () => ((benih = (benih * 48271) % 2147483647) / 2147483647);
 const pilih = (a) => a[Math.floor(acak() * a.length)];
-
-/** Kumpulan kotak, digabung jadi satu path per warna berurutan. */
-class Lapis {
-  isi = [];
-  kotak(x, y, w, h, c) {
-    const akhir = this.isi.at(-1);
-    const d = `M${x} ${y}h${w}v${h}h${-w}z`;
-    if (akhir?.c === c) akhir.d += d;
-    else this.isi.push({ c, d });
-  }
-  gambar(baris, x, y, warna, skala = 1) {
-    for (const [huruf, c] of Object.entries(warna))
-      baris.forEach((b, j) => {
-        for (const m of b.matchAll(new RegExp(`${huruf}+`, 'g'))) this.kotak(x + m.index * skala, y + j * skala, m[0].length * skala, skala, c);
-      });
-  }
-  toString() {
-    return this.isi.map(({ c, d }) => `<path fill="${c}" d="${d}"/>`).join('');
-  }
-}
 
 function banner(nama) {
   benih = 7;
@@ -122,7 +101,7 @@ function banner(nama) {
 
   const sampan = new Lapis();
   sampan.gambar(
-    ['.........hh.........', '........hhhh........', '.........ss.....l...', '........bbbb....k...', '........bbbbd...k...', 'c.......bbb.d...k..c', 'cccccccccccccdcccccc', '.ccccccccccccdccccc.', '..eeeeeeeeeeedeeee..'],
+    SAMPAN,
     0, 0,
     { h: '#e9d9a0', s: '#b57a4e', b: '#f2b632', k: '#4a3325', c: '#a8512c', e: '#6e3220', d: '#d8b27a', l: malam ? '#ffe9a8' : '#c8452a' },
   );

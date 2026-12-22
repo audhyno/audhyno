@@ -1,0 +1,26 @@
+name: Panen eceng gondok
+
+on:
+  schedule:
+    - cron: '17 17 * * *' # 00.17 di Pontianak
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  panen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: node scripts/panen.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - run: |
+          git add assets/panen-*.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Perbarui panen eceng gondok'
+          git pull --rebase
+          git push
