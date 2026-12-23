@@ -9,7 +9,7 @@ import { Lapis, SAMPAN, orang } from './piksel.mjs';
 const W = 300;
 const H = 130;
 // Satu gedung untuk satu karya. Tambah angka di sini kalau ada karya baru.
-const GEDUNG = [15, 22, 18, 27, 13, 20, 31, 17, 24, 14, 21, 28, 16, 25, 19, 34, 15, 23, 18, 29, 14, 26, 20, 16];
+const GEDUNG = [15, 22, 18, 27, 13, 20, 31, 17, 24, 14, 21, 28, 16, 25, 19, 34, 15, 23, 18, 29, 14, 26, 20, 16, 30, 17, 24, 13, 21, 27, 18, 33, 16, 22, 19];
 
 const TEMA = {
   malam: {
@@ -104,11 +104,11 @@ function banner(nama, cuaca) {
   const lampu = [new Lapis(), new Lapis(), new Lapis()];
   kota.kotak(0, DASAR, W, AIR - DASAR, t.tepi);
   GEDUNG.forEach((tinggi, i) => {
-    const x = 7 + i * 12;
+    const x = 10 + i * 8;
     const y = DASAR - tinggi;
     const c = t.gedung[(i * 5 + (i >> 2)) % 6];
-    kota.kotak(x, y, 9, tinggi, c);
-    kota.kotak(x + 7, y, 2, tinggi, '#0000002e');
+    kota.kotak(x, y, 7, tinggi, c);
+    kota.kotak(x + 6, y, 1, tinggi, '#0000002e');
     if (i % 3 === 0) kota.kotak(x + 1, y - 3, 4, 3, c);
     if (i % 5 === 1) kota.kotak(x + 3, y - 5, 1, 5, t.batu);
     for (let b = y + 2; b < DASAR - 2; b += 3)

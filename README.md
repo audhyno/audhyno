@@ -16,17 +16,17 @@ Dude Audhyno Danarto, pelajar **SMAN 1 Pontianak** dan ketua **Ganesha IT**, klu
 
 Saya bikin alat kecil berbahasa Indonesia untuk urusan yang sering merepotkan: foto yang kebesaran, PDF yang harus digabung, cicilan yang susah dihitung. Sebisa mungkin semuanya diproses di perangkat pemakainya, supaya datanya tidak ke mana-mana.
 
-Tiap gedung di kota atas mewakili satu karya, dan semuanya bisa dibuka sekarang juga. Langitnya mengikuti jam dan cuaca Pontianak: kalau di sini hujan, di sana juga hujan.
+Tiap gedung di kota atas mewakili satu karya, 35 semuanya, dan hampir semua bisa langsung dicoba di browser. Langitnya mengikuti jam dan cuaca Pontianak: kalau di sini hujan, di sana juga hujan.
 
 > **In English:** I'm a high school student from Pontianak, a city right on the equator. I build small web tools in Indonesian that mostly run in your browser, no account needed.
 
 ## Terbaru: Kayuh Kapuas
 
-<a href="https://kayuh-kapuas.vercel.app"><img src="assets/kayuh-kapuas.jpg" width="100%" alt="Sampan melaju di Sungai Kapuas, di depan Keraton Kadriyah"></a>
+<a href="https://kayuh-kapuas.vercel.app"><img src="assets/kayuh-kapuas.jpg" width="100%" alt="Balapan sampan di Seribu Parit pada malam Cap Go Meh"></a>
 
-Game balap sampan 3D dari hulu Jembatan Kapuas I sampai garis khatulistiwa. Main langsung di browser HP atau laptop. Selesai balapan, kirim tautannya dan temanmu melawan sampan bayanganmu.
+Game balap sampan 3D di Pontianak: tiga sungai, empat cuaca, dan papan juara yang ganti tiap hari. Balapan sendirian atau bareng sampai delapan sampan, langsung di browser HP atau laptop, tanpa akun.
 
-**[Main sekarang](https://kayuh-kapuas.vercel.app)** · [Kode](https://github.com/audhyno/kayuh-kapuas) · TypeScript, three.js
+**[Main sekarang](https://kayuh-kapuas.vercel.app)** · [Kode](https://github.com/audhyno/kayuh-kapuas) · TypeScript, three.js, Postgres
 
 ## Kayuh sampan ini bareng
 
@@ -55,6 +55,20 @@ Paling rajin: [audhyno](https://github.com/audhyno) (2)
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://corat.vercel.app"><img src="assets/corat.webp" width="100%" alt="Tampilan Corat"></a>
+      <h3>Corat</h3>
+      <p>Tebak gambar bareng 2 sampai 10 teman. Tokoh yang kamu gambar pakai krayon ikut hidup di dalamnya.</p>
+      <p><a href="https://corat.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/corat">Kode</a> · JavaScript, WebSocket, Postgres</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://jeglek.vercel.app"><img src="assets/jeglek.webp" width="100%" alt="Tampilan Jeglek"></a>
+      <h3>Jeglek</h3>
+      <p>Simulator listrik rumah: token tahan berapa hari, dan jam berapa MCB bakal turun.</p>
+      <p><a href="https://jeglek.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/jeglek">Kode</a> · JavaScript, three.js</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://alat-pdf-ten.vercel.app"><img src="assets/alat-pdf.webp" width="100%" alt="Tampilan Alat PDF"></a>
       <h3>Alat PDF</h3>
       <p>Konversi, gabung, pisah, kompres, dan tanda tangan PDF di satu halaman, tanpa upload.</p>
@@ -81,24 +95,10 @@ Paling rajin: [audhyno](https://github.com/audhyno) (2)
       <p><a href="https://langit-xi.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/langit">Kode</a> · JavaScript, Open-Meteo</p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://jadwal-farm-genshin.vercel.app"><img src="assets/jadwal-farm-genshin.webp" width="100%" alt="Tampilan Jadwal Farm"></a>
-      <h3>Jadwal Farm</h3>
-      <p>Perencana farming Genshin Impact, dari domain hari ini sampai habisnya resin.</p>
-      <p><a href="https://jadwal-farm-genshin.vercel.app"><b>Coba</b></a> · <a href="https://github.com/audhyno/jadwal-farm-genshin">Kode</a> · JavaScript, Python</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://e-voting-smansa.vercel.app"><img src="assets/e-voting.webp" width="100%" alt="Tampilan E-Voting OSIS"></a>
-      <h3>E-Voting OSIS</h3>
-      <p>Bilik suara digital pemilihan OSIS SMAN 1 Pontianak 2026/2027. Kredit kode: ZianBOT by zianxy.</p>
-      <p><a href="https://e-voting-smansa.vercel.app"><b>Lihat</b></a> · <a href="https://github.com/audhyno/evoting2026">Kode</a> · JavaScript, Apps Script</p>
-    </td>
-  </tr>
 </table>
 
 <details>
-<summary><b>Buka 17 karya lainnya</b></summary>
+<summary><b>Buka 28 karya lainnya</b></summary>
 <br>
 
 | Untuk | Karya | Gunanya |
@@ -106,18 +106,29 @@ Paling rajin: [audhyno](https://github.com/audhyno) (2)
 | Foto & dokumen | [Pas Foto](https://pas-foto-dun.vercel.app) | Pas foto merah atau biru dari selfie, siap cetak |
 | | [Kecilin Foto](https://kecilin-foto.vercel.app) | Kompres foto sampai pas di bawah batas ukuran formulir online |
 | | [SuratGo](https://suratgo-delta.vercel.app) | Isi formulir, surat resmi langsung jadi |
+| | [Bikin CV](https://bikin-cv-five.vercel.app) | CV ramah ATS dengan 5 template, unduh PDF teks asli |
+| | [CV Beasiswa](https://cv-beasiswa.vercel.app) | CV khusus beasiswa, lengkap dengan skor kesiapan |
+| | [Kotak Serbaguna](https://kotak-serbaguna.vercel.app) | 15 alat foto, PDF, QR, teks, dan kalkulator di satu tempat |
 | Sehari-hari | [Takar](https://takar-sigma.vercel.app) | Konverter satuan yang kenal ons, kuintal, dan tumbak |
 | | [Sedot](https://sedot-six.vercel.app) | Tempel link, simpan video atau audionya |
 | | [JemputAin](https://jemputain.vercel.app) | Bandingkan estimasi harga tiket pesawat dan kereta |
 | | [Pembuat QR Code](https://qr-code-two-gold.vercel.app) | QR untuk link, Wi-Fi, dan WhatsApp |
+| | [Jadwal Farm](https://jadwal-farm-genshin.vercel.app) | Perencana farming Genshin Impact, dari domain hari ini sampai habisnya resin |
+| | [Sehat Harian](https://sehat-harian-olive.vercel.app) | Catat kalori makanan Indonesia, minum air, berat badan, dan olahraga |
+| | [Pulse](https://pulse-dashboard-sooty.vercel.app) | Cuaca, kurs, kripto, dan gempa bumi dalam satu layar |
+| | [LumiZero](https://github.com/audhyno/LumiZero) | Aplikasi Windows 11 untuk meredupkan layar sampai 0% |
 | Belajar | [LinguaLive](https://lingualive-weld.vercel.app) | Latihan ngobrol bahasa asing dengan AI yang menjawab lewat suara |
+| | [Jalan Kuliah](https://jalan-kuliah.vercel.app) | Teman belajar anak SMA menuju kuliah: timer fokus, tugas, dan skor tryout UTBK |
+| | [Belajar Bahasa](https://belajar-bahasa-chi.vercel.app) | Kosakata Inggris, Jepang, dan Korea dengan kartu hafalan dan kuis |
 | | [Kalku](https://kalku-kappa.vercel.app) | Kalkulator matematika yang menunjukkan caranya |
 | | [Kartu Hafalan](https://kartu-hafalan-mu.vercel.app) | Flashcard dengan sistem kotak Leitner |
 | | [Fokus Pomodoro](https://fokus-pomodoro-amber.vercel.app) | Timer pomodoro dengan daftar tugas |
 | Uang | [Buat Invoice](https://buat-invoice-theta.vercel.app) | Invoice, penawaran, dan kwitansi rapi tanpa daftar akun |
 | | [Hitung Cicilan](https://hitung-cicilan-five.vercel.app) | Berapa cicilannya, dan berapa bunga yang sebenarnya dibayar |
+| | [Dompetku](https://dompetku-six-rho.vercel.app) | Catatan keuangan dan anggaran, datanya hanya di perangkatmu |
 | | [Patungan](https://bagibagi-delta.vercel.app) | Catat pengeluaran bareng, lihat siapa transfer ke siapa |
 | Sekolah | [Kamus Mini Web Dev](https://audhyno.github.io/Kamus-HTML-dan-CSS/) | Kamus HTML dan CSS untuk anggota baru Ganesha IT |
+| | [E-Voting OSIS](https://e-voting-smansa.vercel.app) | Bilik suara digital pemilihan OSIS SMAN 1 Pontianak 2026/2027. Kredit kode: ZianBOT by zianxy |
 | Developer & AI | [Jarvis from Kapuas](https://jarvisfromkapuas.vercel.app) | Asisten suara untuk saham Indonesia, kripto, dan agenda harian |
 | | [DevBox](https://devbox-sandy.vercel.app) | Dua belas alat developer dalam satu halaman |
 
@@ -127,8 +138,8 @@ Paling rajin: [audhyno](https://github.com/audhyno) (2)
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=9&theme=dark">
-    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=9&theme=light" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, three.js, Vite, Node.js, Express, Python, Firebase, Lua, C++, Arduino, Figma, Git">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Ccs%2Cpostgres%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=10&theme=dark">
+    <img src="https://skillicons.dev/icons?i=ts%2Cjs%2Chtml%2Ccss%2Creact%2Cnextjs%2Ctailwind%2Cthreejs%2Cvite%2Cnodejs%2Cexpress%2Cpy%2Ccs%2Cpostgres%2Cfirebase%2Clua%2Ccpp%2Carduino%2Cfigma%2Cgit&perline=10&theme=light" alt="TypeScript, JavaScript, HTML, CSS, React, Next.js, Tailwind CSS, three.js, Vite, Node.js, Express, Python, C#, PostgreSQL, Firebase, Lua, C++, Arduino, Figma, Git">
   </picture>
 </p>
 
@@ -142,7 +153,7 @@ Paling rajin: [audhyno](https://github.com/audhyno) (2)
 - **April:** [Kamus Mini Web Dev](https://audhyno.github.io/Kamus-HTML-dan-CSS/) untuk anggota baru Ganesha IT.
 - **Juli:** [halaman sambutan MPLS](https://github.com/audhyno/Welcome-To-Ganesha-IT-2026-by-audhyno) untuk siswa baru yang ingin mengenal klub IT.
 - **Oktober sampai November:** [e-voting OSIS](https://e-voting-smansa.vercel.app) SMAN 1 Pontianak.
-- **Desember:** [Kayuh Kapuas](https://kayuh-kapuas.vercel.app), balap sampan 3D sampai garis khatulistiwa.
+- **Desember:** [Kayuh Kapuas](https://kayuh-kapuas.vercel.app), [Corat](https://corat.vercel.app), dan [Jeglek](https://jeglek.vercel.app).
 
 ## Di luar web
 
