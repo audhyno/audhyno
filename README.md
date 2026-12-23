@@ -12,7 +12,7 @@
 
 ## Halo, saya Audhyno
 
-Dude Audhyno Danarto, pelajar **SMAN 1 Pontianak** dan ketua **Ganesha IT**, klub IT di sekolah.
+[Dude Audhyno Danarto](https://audhyno.vercel.app), pelajar **SMAN 1 Pontianak** dan ketua **Ganesha IT**, klub IT di sekolah.
 
 Saya bikin alat kecil berbahasa Indonesia untuk urusan yang sering merepotkan: foto yang kebesaran, PDF yang harus digabung, cicilan yang susah dihitung. Sebisa mungkin semuanya diproses di perangkat pemakainya, supaya datanya tidak ke mana-mana.
 
